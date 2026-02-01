@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>I'm Sorry ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      font-family: 'Georgia', serif;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .card {
+      background: white;
+      max-width: 420px;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    h1 {
+      color: #e63946;
+      margin-bottom: 10px;
+    }
+    p {
+      color: #333;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+    .heart {
+      font-size: 40px;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+    .footer {
+      margin-top: 20px;
+      font-style: italic;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="heart">❤️</div>
+    <h1>I’m Sorry</h1>
+    <p>
+      I know I hurt you, and I hate that I was the reason your smile faded even for a moment.
+      There’s no excuse — only regret and a promise to do better.
+    </p>
+    <p>
+      You mean more to me than my ego, my words, or my mistakes.
+      I’m learning, I’m listening, and I’m choosing you — every day.
+    </p>
+    <p>
+      Please forgive me.
+    </p>
+    <div class="footer">
+      Always yours,<br>
+      <strong>— Sarthak</strong>
+    </div>
+  </div>
+</body>
+</html>
